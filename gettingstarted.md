@@ -50,5 +50,5 @@ salt-ui是一套基于react的ui组件库，遵循钉钉微应用设计规范。
 </html>
 ```
 
-更多的上手示例，请参考 https://github.com/saltjs/salt-fetch/blob/master/demo/html/index.html
+更多的上手示例，请参考 https://github.com/saltjs/salt-ui/blob/master/demo/html/index.html
 
