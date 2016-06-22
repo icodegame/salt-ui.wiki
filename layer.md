@@ -17,8 +17,8 @@
 
 | 配置项 | 必填 | 默认值 | 功能/备注 |
 |---|----|---|----|
-|onClick|optional|Tingle.noop|点击之后的响应事件|
-|onHide|optional|Tingle.noop| 关闭时的响应事件|
+|onClick|optional|SaltUI.noop|点击之后的响应事件|
+|onHide|optional|SaltUI.noop| 关闭时的响应事件|
 |zIndex|optional| 无，使用自动生成机制，但用户也可以自定义传入 | zIndex|
 |mask|optional|true| 是有遮罩层 |
 |show|optional|false| 是否直接展示|

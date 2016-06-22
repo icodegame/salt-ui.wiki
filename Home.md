@@ -1,4 +1,5 @@
-#Awesome salt-ui
+# salt-ui
+
 ###快速上手
 [Getting started](https://github.com/saltjs/salt-ui/wiki/gettingstarted)
 

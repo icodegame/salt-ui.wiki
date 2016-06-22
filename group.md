@@ -89,13 +89,13 @@
 
 首先引入`Group`，其中`Group`下面包含`Head`和`List`两个子组件。
 
-项目环境下，`Tingle`是全局变量：
+项目环境下，`SaltUI`是全局变量：
 
 ```
 // ES5
-var Group = Tingle.Group;
+var Group = SaltUI.Group;
 // ES2015
-let {Group} = Tingle;
+let {Group} = SaltUI;
 ```
 
 ```

@@ -5,11 +5,6 @@ tingle-switch 是一个切换的开关，跟ios中的开关一样.
 
 ## Simple Usage
 
-```html
-<div id="TingleDemo"></div>
-
-```
-
 ```js
 class Demo extends React.Component {
 

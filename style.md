@@ -161,22 +161,3 @@
 #### 3d speed up:
 
 * t-3D: 即`transform translateZ(0)`，开启3D加速，谨慎使用。
-
-## CSS Mixin
-
-#### radius(n)
-
-创建圆角样式，单位`px`
-
-#### shadow(x, y, b, s, a)
-
-创建阴影样式，单位`px`
-
-#### rem(px)
-
-将`px`值转换为`rem`值
-
-#### hairline(attribute, color)
-
-生成 hairline
-

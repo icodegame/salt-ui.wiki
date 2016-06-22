@@ -41,7 +41,6 @@ salt-ui是一套基于react的ui组件库，遵循钉钉微应用设计规范。
 	</head> 
 	<body class="zh-cn">  
 		<div id="App"></div> 
-		<div id="TingleIconSymbolsDemo"></div> 
 		<script src="https://g.alicdn.com/ilw/ding/0.9.2/scripts/dingtalk.js"></script> 
 		<script src="//g.alicdn.com/platform/tingle-ui/1.0.13/salt-ui.min.js"></script>  
 		<!-- 项目脚本资源加载 --> 

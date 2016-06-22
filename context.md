@@ -1,5 +1,4 @@
 # context
-# Context
 
 `SaltUI`的上下文模块，提供全局性的属性和方法。
 
