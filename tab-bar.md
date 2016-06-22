@@ -6,9 +6,6 @@
 ## Simple Usage
 
 ```es6
-
-const TabBar = require('@ali/tingle-tab-bar');
-
 class Demo extends React.Component {
 
     constructor(props) {

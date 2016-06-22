@@ -4,8 +4,6 @@
 ## Simple Usage
 
 ```js
-const Mask = require('@ali/tingle-mask');
-
 class Demo extends React.Component {
 
     constructor(props) {

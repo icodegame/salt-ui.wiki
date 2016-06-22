@@ -48,7 +48,7 @@
 
 #### icon
 
-描述：传入 icon 可以显示右侧图标, icon 为 tingle-icon 的使用参数, 如 `{name: 'angle-right', fill: '#ccc'}`, 图标支持tingle-icon-souce里的全局图标
+描述：传入 icon 可以显示右侧图标, icon 为`icon` 的使用参数, 如 `{name: 'angle-right', fill: '#ccc'}`
 类型：Object
 
 默认：{}

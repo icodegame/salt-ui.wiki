@@ -1,5 +1,5 @@
 # textarea-field
-这是一个 tingle 组件，表单多行文本框，包括标题和表单。
+表单多行文本框，包括标题和表单。
 
 <img src="https://img.alicdn.com/tps/TB16O_3JpXXXXbeXpXXXXXXXXXX-750-1254.png" alt="" width="375"/>
 

@@ -66,8 +66,6 @@
 ## Simple Usage
 
 ```javascript
-import {Button} from 'tingle';
-
 let View = React.createClass({
   handleClick() {
     console.log('a button clicked')

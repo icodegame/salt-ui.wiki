@@ -91,7 +91,7 @@ data，所有复选框数据
 
 #### groupListFlag
 
-描述：是否使用tingle-group来布局checkbox
+描述：是否使用`group`来布局checkbox
 
 类型：Boolen
 
@@ -101,7 +101,7 @@ data，所有复选框数据
 
 #### groupListArgument
 
-描述：如果tingle-group为true，可以传入tingle-group相关参数
+描述：如果`group`为true，可以传入`group`相关参数
 
 类型：Object
 

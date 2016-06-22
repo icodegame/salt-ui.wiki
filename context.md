@@ -1,7 +1,7 @@
 # context
 # Context
 
-`tingle`的上下文模块，提供全局性的属性和方法。
+`SaltUI`的上下文模块，提供全局性的属性和方法。
 
 ### 手势事件去差异
 
@@ -77,7 +77,7 @@ Context.rem(750, 640); // 基于`640px`的设计稿，`750px`等于`11.71875rem`
 使用：
 
 ```js
-var Context = require('tingle-context');
+var Context = SaltUI.Context;
 var privateRem = Context.makePrivateRem(640); // 创建基于`640px`宽的`rem`方法
 privateRem(750); // 基于`640px`的设计稿，`750px`等于`11.71875rem`
 

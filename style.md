@@ -1,7 +1,6 @@
 # style
-# tingle-style
 
-`style`是`tingle`的底层样式实现方案，包括两个部分的实现：
+`style`是底层样式实现方案，包括两个部分的实现：
 
 #### CSS
 
@@ -36,7 +35,7 @@
 
 ## CSS Flexbox
 
-`tingle`中，所有`flexbox`相关的`class`值，都以`t-FB`为前缀。更简单的使用方式请看`tingle-box`。
+`salt-ui`中，所有`flexbox`相关的`class`值，都以`t-FB`为前缀。
 
 #### 定义伸缩容器：
 
@@ -180,171 +179,6 @@
 #### hairline(attribute, color)
 
 生成 hairline
-
-## CSS Vars
-
-#### border-radius
-
-`$tab-radius = 4px;` // tab 圆角
-
-`$button-radius = 4px;` // button 圆角
-
-`$icon-radius = 9px;` // 图标背景图圆角
-
-#### font-size
-
-`$font-size-t1 = 10px;` //T1
-
-`$font-size-t2 = 12px;` //T2
-
-`$font-size-t3 = 13px;` //T3
-
-`$font-size-t4 = 14px;` //T4
-
-`$font-size-t5 = 16px;` //T5
-
-`$font-size-t6 = 17px;` //T6
-
-`$font-size-t7 = 18px;` //T7
-
-`$font-size-t8 = 20px;` //T8
-
-`$font-size-t9 = 24px;` //T9
-
-`$font-size-t10 = 28px;` //T10
-
-`$font-size-t11 = 36px;` //T11
-
-`$font-size-t1-lh = 12px;` //T1对应行高
-
-`$font-size-t2-lh = 18px;` //T2对应行高
-
-`$font-size-t3-lh = 18px;` //T3对应行高
-
-`$font-size-t4-lh = 20px;` //T4对应行高
-
-`$font-size-t5-lh = 22px;` //T5对应行高
-
-`$font-size-t6-lh = 22px;` //T6对应行高
-
-`$font-size-t7-lh = 24px;` //T7对应行高
-
-`$font-size-t8-lh = 28px;` //T8对应行高
-
-`$font-size-t9-lh = 30px;` //T9对应行高
-
-`$font-size-t10-lh = 32px;` //T10对应行高
-
-`$font-size-t11-lh = 46px;` //T11对应行高
-
-`$font-size-field-text = $font-size-t4;` //表单中文本字号
-
-`$font-size-field-label = $font-size-t4;` //表单中 label 字号
-
-`$font-size-field-title = $font-size-t4;` //表单中 title 字号
-
-`$font-size-field-text-lh = $font-size-t4-lh;` //表单中文本字号对应行高
-
-`$font-size-field-label-lh = $font-size-t4-lh;` //表单中 label 字号对应行高
-
-`$font-size-field-title-lh = $font-size-t4-lh;` //表单中 title 字号对应行高
-
-#### color
-
-`$brand-primary = B1_1;` //品牌色
-
-`$brand-secondary = B1_2;` //品牌色
-
-`$brand-complement = B3_1;` //补色
-
-`$brand-comosite = B3_2;` //复合
-
-`$brand-deep = B3_3;` //浓度
-
-`$function-red = F1_1;` //功能色
-
-`$function-orange = F2_1;` //功能色
-
-`$function-green = F3_1;` //功能色
-
-`$function-blue = F4_1;` //功能色
-
-`$function-cyan = F5_1;` //功能色
-
-`$function-purple = F6_1;` //功能色
-
-`$function-red-light = F1_2;` //功能色
-
-`$function-orange-light = F2_2;` //功能色
-
-`$function-green-light = F3_2;` //功能色
-
-`$function-blue-light = F4_2;` //功能色
-
-`$function-cyan-light = F5_2;` //功能色
-
-`$basic-100 = N1_1;` //中立色
-
-`$basic-200 = N1_2;` //中立色
-
-`$basic-300 = N1_3;` //中立色
-
-`$basic-400 = N1_4;` //中立色
-
-`$basic-500 = N1_5;` //中立色
-
-`$basic-600 = N1_6;` //中立色
-
-`$basic-700 = N1_7;` //中立色
-
-`$gray-darker = N2_5;` //中立色
-
-`$gray-dark = N2_4;` //中立色
-
-`$gray = N2_3;` //中立色
-
-`$gray-light = N2_2;` //中立色
-
-`$gray-lighter = N2_1;` //中立色
-
-`$text-primary = N2_5;` //文本色-主要
-
-`$text-seconary = N2_3;` //文本色-次要
-
-`$text-placeholder = N2_1;` //文本色-placeholder
-
-`$text-disabled = N2_1;` //文本色-disabled
-
-`$text-helper = N2_2;` //文本色-辅助
-
-`$text-ali = 阿里橙;` //文本色-阿里橙
-
-`$border = N1_6(B-2);` //边框色
-
-`$white = $basic-100;` //白色
-
-`$bg = N1_1(B-3);` //背景色
-
-`$bg-hover = N1_1(B-6);` //背景色 hover
-
-`$scroller = N1_1(B+1);` //滚动条
-
-
-#### hsv
-
-`hsv(h, s, v)` 通过给定的 h (色相) s (饱和度) v (色调) 来生成色值
-
-`hsvTransform(color, hTransform, sTransform, vTransform)` 通过色值和变换规则来生成色值
-
-`hsvhue(color)` 通过色值来获取 h (色相)
-
-`hsvsaturation(color)` 通过色值来获取 s (饱和度)
-
-`hsvvalue(color)` 通过色值来获取 v (色调)
-
-#### prefix
-
-`$prefix = 't';` //默认是 `t`
 
 ## JS Utils
 

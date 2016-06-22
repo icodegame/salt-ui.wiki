@@ -19,8 +19,8 @@
 ## Simple Usage
 
 ```
-const Avatar = require('../src');
-const Context = require('tingle-context');
+const Avatar = SaltUI.Avatar;
+const Context = SaltUI.Context;
 let global = Context.getGlobal('avatar');
 global.colors = ['green', 'grey', 'orange', 'blue', 'red'];
 global.defaultSrc = 'https://img.alicdn.com/tps/TB1.IgIKpXXXXbgXpXXXXXXXXXX-116-116.png';

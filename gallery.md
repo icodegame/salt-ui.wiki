@@ -54,7 +54,7 @@ var images = [{
 
 ## Props
 
-> 与 `tingle-slide` 的参数一致，`tingle-slide` 的参数可以 [[参考这里]](http://gitlab.alibaba-inc.com/tingle-ui/tingle-slide) ，此外还有两个额外参数：
+> 与 `slide` 的参数一致，此外还有两个额外参数：
 
 ### images
 
