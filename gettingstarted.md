@@ -10,10 +10,10 @@ salt-ui是一套基于react的ui组件库，遵循钉钉微应用设计规范。
 
 |来源|地址|
 |---|----|
-| css| [//g.alicdn.com/platform/tingle-ui/1.0.13/salt-ui.min.css](//g.alicdn.com/platform/tingle-ui/1.0.13/salt-ui.min.css) |
-|js| [//g.alicdn.com/platform/tingle-ui/1.0.13/salt-ui.min.js](//g.alicdn.com/platform/tingle-ui/1.0.13/salt-ui.min.js)|
+| css| [//g.alicdn.com/platform/tingle-ui/1.0.19/salt-ui.min.css](//g.alicdn.com/platform/tingle-ui/1.0.19/salt-ui.min.css) |
+|js| [//g.alicdn.com/platform/tingle-ui/1.0.19/salt-ui.min.js](//g.alicdn.com/platform/tingle-ui/1.0.19/salt-ui.min.js)|
 
-目前 salt-ui 最新的版本是 **1.0.13**
+目前 salt-ui 最新的版本是 **1.0.19**
 
 #### 方式二（npm）
 
