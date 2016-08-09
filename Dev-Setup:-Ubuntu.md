@@ -1,4 +1,5 @@
 Welcome to the salt-ui wiki!
+
 Ubuntu 14.04或Ubuntu 16.04环境搭建(以下为刚安装好系统后命令)
 
     sudo apt-get update
