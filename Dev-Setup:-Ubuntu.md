@@ -1,6 +1,8 @@
 Welcome to the salt-ui wiki!
 
-Ubuntu 14.04或Ubuntu 16.04环境搭建(以下为刚安装好系统后命令)
+## Ubuntu 14.04或Ubuntu 16.04环境搭建(以下为刚安装好系统后命令,)
+
+非root帐号登录,nowa只支持4.0<=node<5.0，npm>=3.0
 
     sudo apt-get update
     sudo apt-get -y install make build-essential curl git zlib1g-dev python2.7 libkrb5-dev
